@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="background">
+    <file>equis.jpg</file>
+    <file>cerrar.jpg</file>
+    <file>universidad.jpg</file>
+    <file>fuente.jpg</file>
+  </qresource>
+</RCC>

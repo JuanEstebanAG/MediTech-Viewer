@@ -1,0 +1,43 @@
+<RCC>
+  <qresource prefix="iconos">
+    <file>barra-de-menus.png</file>
+    <file>cerrar.jpg</file>
+    <file>cerrar.png</file>
+    <file>confirmarsalir.png</file>
+    <file>dicom.png</file>
+    <file>dicom1.png</file>
+    <file>dicom2.png</file>
+    <file>dicom3.png</file>
+    <file>dicom4.png</file>
+    <file>dicom128.png</file>
+    <file>equis.jpg</file>
+    <file>fuente.jpg</file>
+    <file>iniciologo.png</file>
+    <file>logocsv.png</file>
+    <file>logocsv1.png</file>
+    <file>logomat.png</file>
+    <file>logopngjpg.png</file>
+    <file>maximizar.png</file>
+    <file>minimizar.png</file>
+    <file>restaurar.png</file>
+    <file>universidad.jpg</file>
+    <file>barra-de-menus.png</file>
+    <file>cerrar.png</file>
+    <file>maximizar.png</file>
+    <file>minimizar.png</file>
+    <file>restaurar.png</file>
+    <file>dicom4.png</file>
+    <file>dicom128.png</file>
+    <file>iniciologo.png</file>
+    <file>logomat.png</file>
+    <file>logocsv.png</file>
+    <file>logocsv1.png</file>
+    <file>confirmarsalir.png</file>
+    <file>dicom.png</file>
+    <file>dicom1.png</file>
+    <file>dicom2.png</file>
+    <file>dicom3.png</file>
+    <file>dicom4.png</file>
+    <file>logopngjpg.png</file>
+  </qresource>
+</RCC>
